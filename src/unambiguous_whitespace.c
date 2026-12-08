@@ -2,6 +2,11 @@
 
 #define MAX_TEXT_LENGTH 1000
 
+/*
+ * Write a program to copy its input to its output, replacing each tab by \t, each
+ * backspace by \b, and each backslash by \\. This makes tabs and backspaces visible in an
+ * unambiguous way.
+ */
 int main() {
     char output[MAX_TEXT_LENGTH * 2];
 
